@@ -1,6 +1,7 @@
 export default {
   // Navigation
   nav: {
+    restocking: '補充発注',
     overview: '概要',
     inventory: '在庫',
     orders: '注文',
@@ -8,6 +9,31 @@ export default {
     demandForecast: '需要予測',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定すると、需要予測に基づく補充の推奨が表示されます',
+    budget: '利用可能な予算',
+    totalCost: '発注合計',
+    remaining: '予算残高',
+    recommendations: '推奨品目',
+    noRecommendations: '予算を増やすと推奨品目が表示されます。',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    orderPlaced: '発注 {number} を送信しました。注文タブで確認できます。',
+    orderFailed: '発注に失敗しました',
+    loadFailed: '推奨品目の読み込みに失敗しました',
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      demandGrowth: '需要の伸び',
+      quantity: '発注数 / 必要数',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    }
   },
 
   // Dashboard
@@ -103,6 +129,13 @@ export default {
 
   // Orders
   orders: {
+    submitted: {
+      title: '送信済みの発注',
+      empty: '送信された補充発注はまだありません。',
+      loadFailed: '送信済みの発注の読み込みに失敗しました',
+      leadTime: '納品リードタイム',
+      days: '{count}日'
+    },
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
@@ -200,6 +233,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: '送信済み',
     delivered: '配達済み',
     shipped: '出荷済み',
     processing: '処理中',
