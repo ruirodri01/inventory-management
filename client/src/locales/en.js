@@ -1,6 +1,7 @@
 export default {
   // Navigation
   nav: {
+    restocking: 'Restocking',
     overview: 'Overview',
     inventory: 'Inventory',
     orders: 'Orders',
@@ -8,6 +9,31 @@ export default {
     demandForecast: 'Demand Forecast',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget to get restock recommendations based on demand forecasts',
+    budget: 'Available Budget',
+    totalCost: 'Order Total',
+    remaining: 'Remaining Budget',
+    recommendations: 'Recommended Items',
+    noRecommendations: 'Increase the budget to see recommendations.',
+    placeOrder: 'Place Order',
+    placing: 'Placing Order...',
+    orderPlaced: 'Order {number} submitted. Track it in the Orders tab.',
+    orderFailed: 'Failed to place order',
+    loadFailed: 'Failed to load recommendations',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      demandGrowth: 'Demand Growth',
+      quantity: 'Order Qty / Needed',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
   },
 
   // Dashboard
@@ -103,6 +129,13 @@ export default {
 
   // Orders
   orders: {
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders submitted yet.',
+      loadFailed: 'Failed to load submitted orders',
+      leadTime: 'Delivery Lead Time',
+      days: '{count} days'
+    },
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
@@ -200,6 +233,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: 'Submitted',
     delivered: 'Delivered',
     shipped: 'Shipped',
     processing: 'Processing',
